@@ -1,0 +1,29 @@
+name: 'RTC Reward Action'
+description: 'Automatically awards RTC tokens when a PR is merged. Any open source project can use this to reward contributors with crypto.'
+author: 'CHY9213'
+branding:
+  icon: 'award'
+  color: 'green'
+inputs:
+  node-url:
+    description: 'RustChain node URL'
+    required: true
+  amount:
+    description: 'RTC amount to award per merged PR'
+    required: true
+  wallet-from:
+    description: 'Source wallet (e.g. project-fund)'
+    required: true
+  admin-key:
+    description: 'Admin private key for signing transactions'
+    required: true
+  dry-run:
+    description: 'If true, only logs what would happen without sending'
+    required: false
+    default: 'false'
+outputs:
+  transaction-id:
+    description: 'RPC transaction ID if payment was sent'
+runs:
+  using: 'node20'
+  main: 'dist/index.js'

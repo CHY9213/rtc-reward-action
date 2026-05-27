@@ -1,0 +1,11 @@
+{
+  "name": "rtc-reward-action",
+  "version": "1.0.0",
+  "description": "GitHub Action that awards RTC tokens for merged pull requests",
+  "main": "index.js",
+  "scripts": {
+    "build": "npx @vercel/ncc build index.js --out dist --license licenses.txt"
+  },
+  "keywords": [],
+  "license": "MIT"
+}
